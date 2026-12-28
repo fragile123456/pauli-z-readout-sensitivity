@@ -1,0 +1,32 @@
+{
+ "baseline": {
+  "accuracy": 88.70400000000001,
+  "jac_median": 4.606148719787598,
+  "corrupt_k1": 67.784,
+  "time_s": 0.6
+ },
+ "noise": {
+  "accuracy": 88.544,
+  "jac_median": 2.6457529067993164,
+  "corrupt_k1": 88.2,
+  "time_s": 7.7
+ },
+ "scale05": {
+  "accuracy": 88.968,
+  "jac_median": 3.890571117401123,
+  "corrupt_k1": 76.28,
+  "time_s": 5.9
+ },
+ "jacpen01": {
+  "accuracy": 88.488,
+  "jac_median": 2.8220298290252686,
+  "corrupt_k1": 87.816,
+  "time_s": 14.4
+ },
+ "jacpen001": {
+  "accuracy": 89.13600000000001,
+  "jac_median": 3.2074899673461914,
+  "corrupt_k1": 81.568,
+  "time_s": 14.4
+ }
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and this repository if you use this code or these recorded results."
+title: "Input sensitivity of a four-qubit quantum measurement layer: diagnosis and regularisation of Pauli-Z correlator readouts"
+type: software
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+authors:
+  - family-names: Deng
+    given-names: Hailong
+  - family-names: Chen
+    given-names: Siyue
+  - family-names: Zou
+    given-names: Jiawei
+  - family-names: Yang
+    given-names: Feitong
+  - family-names: Jia
+    given-names: Chenyan
+  - family-names: Ye
+    given-names: Pengpeng
+  - family-names: Chen
+    given-names: Hongbo
+  - family-names: Guo
+    given-names: Cong
+  - family-names: Chen
+    given-names: Xiaochun

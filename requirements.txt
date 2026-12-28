@@ -1,0 +1,9 @@
+# Captured run environment (Linux/Windows CUDA build)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+numpy==1.26.4
+Pillow==12.2.0
+h5py==3.16.0
+matplotlib==3.11.1
+
+# The quick verification script only needs numpy.

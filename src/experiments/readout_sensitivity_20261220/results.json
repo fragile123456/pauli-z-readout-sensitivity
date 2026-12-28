@@ -1,0 +1,40 @@
+{
+ "protocol": {
+  "seeds": [
+   1781,
+   1782,
+   1783
+  ],
+  "epochs": 8,
+  "batch": 1024,
+  "jac_samples": 1024,
+  "jac_probes": 24,
+  "noise_std": 0.291
+ },
+ "seeds": {
+  "1781": {
+   "classical_acc": 89.08,
+   "quantum_acc": 88.70400000000001,
+   "jac_quantum_median": 4.606148719787598,
+   "jac_classical_median": 0.926754891872406,
+   "jac_quantum_mean": 5.708621978759766,
+   "jac_classical_mean": 3.0397543907165527
+  },
+  "1782": {
+   "classical_acc": 89.44,
+   "quantum_acc": 88.62400000000001,
+   "jac_quantum_median": 6.230435848236084,
+   "jac_classical_median": 0.2890760898590088,
+   "jac_quantum_mean": 6.1618733406066895,
+   "jac_classical_mean": 1.174084186553955
+  },
+  "1783": {
+   "classical_acc": 89.232,
+   "quantum_acc": 88.688,
+   "jac_quantum_median": 5.067661762237549,
+   "jac_classical_median": 0.431354820728302,
+   "jac_quantum_mean": 6.065016746520996,
+   "jac_classical_mean": 3.147479295730591
+  }
+ }
+}
