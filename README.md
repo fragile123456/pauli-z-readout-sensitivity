@@ -92,6 +92,8 @@ Five seeds (1781–1785), official test set, mean accuracy (%):
 
 Paired seed-bootstrap 95% intervals (200,000 resamples): NCSR − classical+Jacobian is +0.24 points clean [−1.83, 2.29] and +0.51 points at k = 1.0 [−3.39, 3.16]; SR-PZ − baseline is +13.07 points at k = 1.0 [7.76, 17.41]. Intervals containing zero are reported as such and are not claims of a difference.
 
+The same penalty has a much larger gain on the quantum head than on the classical control: +13.07 points at k = 1.0 versus +0.86 points. The difference in gains is +12.21 points (95% seed-bootstrap interval 6.49 to 17.57), positive in all five seeds. The clean-accuracy difference in gains is +0.26 points [−2.11, 2.67] and is not resolved. This is a differential response to the same training intervention, not an overall accuracy advantage over the classical controls.
+
 ## Data, weights and licensing
 
 Original project code is released under the MIT License (`LICENSE`). The DeepYeast dataset, its derived feature arrays, and upstream encoder weights are not included and remain subject to their upstream terms; see `DATA_RIGHTS.md` and `THIRD_PARTY_NOTICES.md`. The small readout checkpoints under `src/experiments/` are original project artefacts retained as experimental records.

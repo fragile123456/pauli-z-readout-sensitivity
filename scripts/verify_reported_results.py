@@ -73,6 +73,19 @@ def paired_bootstrap() -> None:
             print(f"  {a} - {b:21s} {label:6s}: {d.mean():+6.2f} pp  [{lo:+.2f}, {hi:+.2f}]")
     print("Intervals containing 0 do not establish a difference at this seed count.")
 
+    print("\nSame-penalty difference in gains: (SR-PZ - baseline) - (classical+Jacobian - classical)")
+    for metric, label in [("test_acc", "clean"), ("k1", "k=1.0")]:
+        qgain = values("jacpen001", metric) - values("baseline", metric)
+        cgain = values("classical_jacpen004", metric) - values("classical", metric)
+        d = qgain - cgain
+        bs = d[index].mean(1)
+        lo, hi = np.percentile(bs, [2.5, 97.5])
+        print(f"  {label:6s}: {d.mean():+6.2f} pp  [{lo:+.2f}, {hi:+.2f}]")
+    print("Per-seed k=1.0 difference in gains:",
+          [round(float(x), 2) for x in
+           (values("jacpen001", "k1") - values("baseline", "k1")) -
+           (values("classical_jacpen004", "k1") - values("classical", "k1"))])
+
 
 if __name__ == "__main__":
     table12()

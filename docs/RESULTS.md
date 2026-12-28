@@ -26,3 +26,7 @@ Source: `results/five_seed_official_test.json` (baseline, jacpen001, NCSR, class
 | SR-PZ − baseline | −0.58 | [−2.23, 0.52] | +13.07 | [7.76, 17.41] |
 
 Intervals containing zero are not interpreted as a difference. With five seeds these intervals are descriptive and are not a substitute for an independent replication.
+
+## Difference in gains from the same Jacobian penalty
+
+The seed-level gain at k = 1.0 is 13.07 points for SR-PZ (jacpen001 − baseline) and 0.86 points for the classical control (classical + Jacobian − classical). Their paired difference is 12.21 points with a seed-bootstrap 95% interval of 6.49 to 17.57; the five per-seed differences are 10.43, 19.10, 19.13, 0.97 and 11.41 points, all positive. The corresponding clean-accuracy difference in gains is 0.26 points (95% interval −2.11 to 2.67) and is not resolved. Recorded in `results/five_seed_paired_bootstrap.json` under `difference_in_gains`.
